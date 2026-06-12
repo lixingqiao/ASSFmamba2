@@ -37,7 +37,7 @@ Please download the hyperspectral datasets from their official sources and organ
 
 ```text
 data/
-├── PaviaU/
+├── UP/
 ├── Houston/
 ├── HanChuan/
 └── HongHu/
@@ -67,12 +67,6 @@ The dataset index is defined as:
 1: WHU-Hi-HanChuan
 2: WHU-Hi-HongHu
 3: Houston2013
-```
-
-If you keep the original script name, you can run:
-
-```bash
-python train_MambaHSI.py --dataset_index 0
 ```
 
 The default settings follow the experimental configuration in the paper:
